@@ -4,8 +4,6 @@
 
 A test automation portfolio built with Playwright and TypeScript, demonstrating UI, API, and end-to-end testing across three progressively complex targets. Backed by a sharded CI pipeline and augmented with custom Claude Code skills and a QA engineer agent used throughout development.
 
-This is the flagship of a three-stack portfolio — see also [Selenium + Java](../selenium-java-automation-portfolio) and [Cypress + JavaScript](../cypress-javascript-automation-portfolio).
-
 ## Tech stack
 
 - [Playwright](https://playwright.dev/) + TypeScript — test runner and browser automation
